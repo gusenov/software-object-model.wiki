@@ -1,0 +1,5 @@
+- [Qt 6](https://doc.qt.io/qt-6/index.html)
+   - [Qt QML](https://doc.qt.io/qt-6/qtqml-index.html)
+      - [Signal and Handler Event System](https://doc.qt.io/qt-6/qtqml-syntax-signals.html)
+         - Property change signal handlers
+            - A signal is automatically emitted when the value of a QML property changes. This type of signal is a *property change signal* and signal handlers for these signals are written in the form ```on<Property>Changed```, where ```<Property>``` is the name of the property, with the first letter capitalized.

@@ -1,0 +1,4 @@
+- [cppreference.com](https://en.cppreference.com/w/cpp)
+   - [Utility library](https://en.cppreference.com/w/cpp/utility)
+      - [std::variant](https://en.cppreference.com/w/cpp/utility/variant)
+         - [std::visit](https://en.cppreference.com/w/cpp/utility/variant/visit)
