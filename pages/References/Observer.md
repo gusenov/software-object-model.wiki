@@ -1,0 +1,17 @@
+- [Microsoft](https://www.microsoft.com/)
+   - [Microsoft Learn](https://learn.microsoft.com/en-us/)
+      - [.NET documentation](https://learn.microsoft.com/en-us/dotnet/)
+         - [.NET API browser](https://learn.microsoft.com/en-us/dotnet/api/)
+            - [System Namespace](https://learn.microsoft.com/en-us/dotnet/api/system)
+               - [IObserver<T> Interface](https://learn.microsoft.com/en-us/dotnet/api/system.iobserver-1)
+
+- [Angular](https://angular.io/)
+   - [Angular docs](https://angular.io/docs)
+      - [Observables compared to other techniques](https://angular.io/guide/comparing-observables)
+
+- [Embarcadero Cross-Platform App Development Software](https://www.embarcadero.com/)
+   - [Embarcadero/IDERA Documentation Wiki](https://docwiki.embarcadero.com/)
+      - [RAD Studio API Documentation](https://docwiki.embarcadero.com/Libraries/en/Main_Page)
+         - [System](https://docwiki.embarcadero.com/Libraries/en/System)
+            - [System.Classes](https://docwiki.embarcadero.com/Libraries/en/System.Classes)
+               - [System.Classes.IObserver](https://docwiki.embarcadero.com/Libraries/en/System.Classes.IObserver)
