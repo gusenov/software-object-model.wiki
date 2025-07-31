@@ -1,0 +1,2 @@
+- Kivy
+   - documentation / [Changelog](https://kivy.org/doc/stable/changelog.html#changelog)
