@@ -1,0 +1,4 @@
+- [Rust Programming Language](https://rust-lang.org/)
+   - [Rust Documentation](https://doc.rust-lang.org/stable/)
+      - [std](https://doc.rust-lang.org/std/)
+         - [std::result](https://doc.rust-lang.org/std/result/)
