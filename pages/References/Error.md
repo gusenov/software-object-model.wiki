@@ -35,6 +35,32 @@
       - Exceptions in C++
       - C++ Standard Library Exceptions
 
+# Java
+
+- [Java Platform, Standard Edition (Java SE) 8](https://docs.oracle.com/javase/8/)
+   - [Exception](https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html)
+      - [ReflectiveOperationException](https://docs.oracle.com/javase/8/docs/api/java/lang/ReflectiveOperationException.html)
+         - [NoSuchFieldException](https://docs.oracle.com/javase/8/docs/api/java/lang/NoSuchFieldException.html)
+         - [NoSuchMethodException](https://docs.oracle.com/javase/8/docs/api/java/lang/NoSuchMethodException.html)
+      - [RuntimeException](https://docs.oracle.com/javase/8/docs/api/java/lang/RuntimeException.html)
+         - [NoSuchElementException](https://docs.oracle.com/javase/8/docs/api/java/util/NoSuchElementException.html)
+         - [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html)
+
+# Microsoft
+
+- [.NET documentation](https://learn.microsoft.com/en-us/dotnet/)
+   - [.NET API browser](https://learn.microsoft.com/en-us/dotnet/api/)
+      - [InvalidOperationException Class](https://learn.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)
+      - [MissingMemberException Class](https://learn.microsoft.com/en-us/dotnet/api/system.missingmemberexception)
+      - [MissingFieldException Class](https://learn.microsoft.com/en-us/dotnet/api/system.missingfieldexception)
+      - [MissingMethodException Class](https://learn.microsoft.com/en-us/dotnet/api/system.missingmethodexception)
+      - [KeyNotFoundException Class](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.keynotfoundexception)
+
+- [Microsoft for Java Developers](https://learn.microsoft.com/en-us/java/)
+   - [Java API Browser](https://learn.microsoft.com/en-us/java/api/)
+      - [ApiError Class](https://learn.microsoft.com/en-us/java/api/com.azure.resourcemanager.compute.models.apierror)
+      - [ErrorResponse Class](https://learn.microsoft.com/en-us/java/api/com.microsoft.azure.management.resourcegraph.v2019_04_01.errorresponse)
+
 # Julia
 
 - [The Julia Programming Language](https://julialang.org/)
